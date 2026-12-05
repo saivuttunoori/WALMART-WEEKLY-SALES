@@ -52,15 +52,15 @@ The `test.csv` file is not used because it has no sales values. The data is **no
 
 1. Clone the repository and create an environment (Python 3.10+ recommended):
    ```bash
-   git clone <https://github.com/saivuttunoori/WALMART-WEEKLY-SALES>
-   cd walmart-sales-demand-forecasting
+   git clone https://github.com/saivuttunoori/WALMART-WEEKLY-SALES.git
+   cd WALMART-WEEKLY-SALES
    python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
    pip install -r requirements.txt
    ```
 2. Download `train.csv`, `stores.csv` and `features.csv` from the Kaggle page above (a free Kaggle account is needed) and place them in `data/raw/`.
 3. Run the notebook:
    ```bash
-   jupyter notebook notebooks/walmart_sales_analysis.ipynb
+   jupyter notebook notebooks/Statistics_final_group_project (1).ipynb
    ```
    You can also upload the notebook and the three CSV files to Google Colab and run it there.
 
