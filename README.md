@@ -35,21 +35,6 @@ The `test.csv` file is not used because it has no sales values. The data is **no
 - **Regression**: department-level models explain only about 6% of the variance (R² = 0.061). At store level, R² reaches 0.667 (0.662 on the test set), with a mean absolute error of about 24% of average weekly store sales. Store size and holiday weeks are the main predictors.
 - **Seasonality**: total weekly sales are stable at around $40–50 million, with a clear peak before Christmas (maximum of about $80.9 million in the week of 2010-12-24) and a drop in January. This supports building stock before peak periods and reducing it afterwards.
 
-## Repository structure
-
-```
-.
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── data/
-│   ├── raw/          # put train.csv, stores.csv, features.csv here (not committed)
-│   └── processed/
-├── notebooks/
-│   └── walmart_sales_analysis.ipynb
-└── outputs/
-```
-
 ## How to reproduce
 
 1. Clone the repository and create an environment (Python 3.10+ recommended):
